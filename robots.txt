@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pakguide-ai.gov.pk/sitemap.xml

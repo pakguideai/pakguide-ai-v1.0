@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Rounded Background Square -->
+  <rect width="512" height="512" rx="112" fill="#059669" />
+  
+  <g stroke="#ffffff" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- Base Pedestal -->
+    <path d="M 120 420 L 392 420" stroke-width="24" />
+    <path d="M 180 390 L 332 390" stroke-width="20" />
+    
+    <!-- Central Pillar -->
+    <path d="M 256 120 L 256 390" stroke-width="24" />
+    
+    <!-- Pillar Capital / Pivot Loop -->
+    <circle cx="256" cy="110" r="14" fill="#ffffff" stroke="none" />
+    
+    <!-- Left Crossbar Beam -->
+    <path d="M 256 140 L 110 180" stroke-width="20" />
+    <!-- Right Crossbar Beam -->
+    <path d="M 256 140 L 402 180" stroke-width="20" />
+    
+    <!-- Left Pan Assembly -->
+    <!-- Suspension Strings -->
+    <path d="M 110 180 L 60 300" stroke-width="12" />
+    <path d="M 110 180 L 160 300" stroke-width="12" />
+    <!-- Pan Bowl (Filled White) -->
+    <path d="M 50 300 C 50 340, 170 340, 170 300 Z" fill="#ffffff" stroke-width="8" />
+    
+    <!-- Right Pan Assembly -->
+    <!-- Suspension Strings -->
+    <path d="M 402 180 L 352 300" stroke-width="12" />
+    <path d="M 402 180 L 452 300" stroke-width="12" />
+    <!-- Pan Bowl (Filled White) -->
+    <path d="M 342 300 C 342 340, 462 340, 462 300 Z" fill="#ffffff" stroke-width="8" />
+  </g>
+</svg>

@@ -1,0 +1,6 @@
+{
+  "name": "PakGuide AI",
+  "description": "An educational platform helping citizens in Pakistan understand police procedures, legal processes, courts, NADRA, passport, license, and public services in simple language with an AI assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
